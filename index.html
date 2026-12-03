@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trauma Cosmetic Store</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Trauma Cosmetic Store — skincare, makeup, fashion, gadgets, faith and lifestyle finds at Ezinkwo, Awkuzu. Call 07033589958.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader" role="status" aria-label="Loading Trauma Cosmetic Store">
+  <div class="pl-inner"><div class="pl-drop"></div><div class="pl-word">Trauma Cosmetics</div><div class="pl-bar"><span></span></div></div>
+</div>
+<header class="appbar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Trauma Cosmetic Store home"><span class="brand-mark"><i></i></span><span><b>Trauma</b><small>Cosmetic Store</small></span></a>
+    <nav class="topnav" aria-label="Main"><a href="index.html" class="active" aria-current="page">Home</a><a href="shop.html">Shop</a><a href="services.html">Services</a><a href="cart.html">Cart</a><a href="contact.html">Contact</a></nav>
+    <button class="icon-btn" id="themeBtn" aria-label="Switch light or dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <a class="icon-btn" href="cart.html" aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="badge" data-count data-n="0">0</span></a>
+  </div>
+</header>
+<main data-page="home">
+<section class="hero"><div class="wrap"><div class="hero-card">
+  <div>
+    <span class="eyebrow">Ezinkwo · Awkuzu</span>
+    <h1>Glow that <em>lasts</em> past the mirror.</h1>
+    <p>Skincare, makeup, fashion and lovely little finds, picked for our sun and our skin. Shop the shelf, book a makeover, and pick up in store or get it delivered.</p>
+    <div class="hero-actions"><a class="btn btn-apricot" href="shop.html">Shop products</a><a class="btn btn-ghost" href="services.html">Our services</a></div>
+    <div class="hero-stats"><div><b>10</b>Collections</div><div><b>4</b>Beauty services</div><div><b>Same day</b>Local delivery</div></div>
+  </div>
+  <div class="hero-photo"><img src="images/hero.jpg" alt="Woman with glowing skin touching her cheek" width="520" height="736"><span class="hero-tag">New arrivals</span><div class="hero-float" id="heroArt" aria-hidden="true"></div></div>
+</div>
+<div class="perks reveal">
+  <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15z"/><path d="M5 19l8-8"/></svg><span><b>Natural care</b>Kind, skin-loving formulas</span></div>
+  <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8 9l4-6 4 6z"/></svg><span><b>Premium quality</b>Original, trusted brands</span></div>
+  <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-4.5-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 6.5-8 11-8 11z"/></svg><span><b>Cruelty-free picks</b>Gentle on skin and conscience</span></div>
+  <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Fast delivery</b>Same day around Awkuzu</span></div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head center reveal"><div><span class="eyebrow">Skincare · Haircare · Selfcare</span><h2>Our beauty collection</h2></div></div>
+  <div class="beauty" id="beautyGrid"></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head reveal"><div><span class="eyebrow">Browse</span><h2>Shop by category</h2></div>
+    <div class="strip-nav"><button id="stripPrev" aria-label="Previous categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button id="stripNext" aria-label="Next categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button></div></div>
+  <div class="strip" id="catStrip" tabindex="0" aria-label="Categories"></div>
+</div></section>
+
+<section class="sec tint"><div class="wrap">
+  <div class="sec-head reveal"><div><span class="eyebrow">Popular now</span><h2>Trending finds</h2><p>What customers are picking up this week.</p></div><a class="link" href="shop.html">View all →</a></div>
+  <div class="grid" id="trendGrid"></div>
+</div></section>
+
+<section class="sec" id="about"><div class="wrap">
+  <div class="about">
+    <div class="about-text reveal">
+      <span class="eyebrow">Who we are</span>
+      <h2>About <em>Trauma</em> Cosmetic Store</h2>
+      <p>We believe in the power of real, everyday beauty. Every product on our shelf is picked to bring out your glow and care for your skin, hair and well-being, at prices that make sense.</p>
+      <p>Walk in at Ezinkwo, Awkuzu for honest advice on what suits your skin, or order from your phone and we bring it to you.</p>
+      <a class="btn btn-line" href="contact.html">Know more about us →</a>
+    </div>
+    <div class="about-art reveal"><img src="images/about.jpg" alt="Jar of face cream beside a pink rose and soft towel" width="728" height="456"></div>
+  </div>
+  <div class="promises reveal">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4-3-8-6-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5-4 8-8 11z"/></svg><span>Gentle on skin</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Dermatologically tested brands</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15z"/><path d="M5 19l8-8"/></svg><span>Paraben-free options</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-4.5-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 6.5-8 11-8 11z"/></svg><span>Beauty for a better you</span></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head reveal"><div><span class="eyebrow">In the studio</span><h2>Beauty services</h2></div><a class="link" href="services.html">All services →</a></div>
+  <div class="services" id="svcTeaser"></div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="faith reveal">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M12 7v6M9 9.5h6"/></svg>
+  <span class="eyebrow">Today's faith reminder</span>
+  <blockquote>“For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.”</blockquote>
+  <cite>Jeremiah 29:11 (KJV)</cite>
+</div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap"><form class="community reveal" id="joinForm">
+  <div class="community-text"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><h2>Join our beauty community</h2><p>Get new arrivals, offers and beauty tips first.</p></div></div>
+  <div class="community-input"><label for="joinEmail" style="position:absolute;left:-9999px">Email or phone number</label><input id="joinEmail" type="text" placeholder="Your email or phone number" autocomplete="email"><a class="btn btn-apricot" id="joinBtn" href="https://wa.me/2347033589958" target="_blank" rel="noopener">Join</a></div>
+</form></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="visit reveal">
+  <div><span class="eyebrow">Visit us</span><h2>Ezinkwo, Awkuzu</h2><p>Open Monday to Saturday, 8 AM – 8 PM. Call or WhatsApp 07033589958.</p></div>
+  <div class="acts"><a class="btn btn-jade" href="contact.html">Get directions</a><a class="btn btn-apricot" href="https://wa.me/2347033589958" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark"><i></i></span><span><b>Trauma</b><small>Cosmetic Store</small></span></a>
+    <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="services.html">Services</a><a href="cart.html">Cart</a><a href="contact.html">Contact</a></nav>
+    <div class="foot-bottom"><span>© <span id="yr"></span> Trauma Cosmetic Store · Ezinkwo, Awkuzu</span><span>Call or WhatsApp: 07033589958</span></div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="App navigation"><a href="index.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</a><a href="shop.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Shop</a><a href="services.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg>Services</a><a href="cart.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Cart<span class="badge" data-count data-n="0">0</span></a><a href="contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Contact</a></nav>
+<button id="toTop" aria-label="Back to top">
+  <svg class="ring" viewBox="0 0 50 50"><circle class="track" cx="25" cy="25" r="22" fill="none" stroke-width="3"/><circle class="prog" id="ringProg" cx="25" cy="25" r="22" fill="none" stroke-width="3" stroke-linecap="round"/></svg>
+  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
